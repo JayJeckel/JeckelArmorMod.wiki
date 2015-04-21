@@ -1,6 +1,6 @@
 Welcome to the JeckelArmorMod wiki!
-----
 ![JeckelArmorMod Banner](https://github.com/JayJeckel/JeckelArmorMod/blob/master/resources/banner.png)
+----
 
 #### Mod Links
 * [Homepage](http://minecraft.jeckelland.site88.net/mods/JeckelArmorMod/)
