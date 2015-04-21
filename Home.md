@@ -1,3 +1,4 @@
+![JeckelArmorMod Banner](https://github.com/JayJeckel/JeckelArmorMod/blob/master/resources/banner.png)
 Welcome to the JeckelArmorMod wiki!
 ----
 
